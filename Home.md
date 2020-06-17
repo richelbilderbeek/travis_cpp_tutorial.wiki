@@ -6,7 +6,7 @@ The tutorial is in a repository that uses other repositories as [Submodules](htt
 
 * Execute the following command from the directory to have the branch tree installed in:
 
-`git clone -b Development --recurse-submodules https://github.com/flywire/travis_cpp_tutorial`
+`git clone -b develop --recurse-submodules https://github.com/flywire/travis_cpp_tutorial`
 
 * To update:
 
